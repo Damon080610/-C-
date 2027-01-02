@@ -28,3 +28,20 @@
 - 最大联系人上限：1000 人
 - 删除、查找、修改均以**姓名**作为匹配依据，不支持重名区分（同名只会匹配到第一个）
 - 使用 system () 函数，仅适配 Windows 平台运行
+#include<iostream>
+#include<string>
+#define MAX 1000
+using namespace std;
+struct person {
+	string n_Name;
+	int n_Sex;
+	int n_Age;
+	string n_Phone;
+	string n_Addr;
+};
+struct personbooks {
+	struct person personarray[MAX];
+	int n_size;
+};
+int main(){
+}
